@@ -1,5 +1,5 @@
 1. Hosting on Heroku
-    - Like crime never stops this site won't either.
+    - Like new stories never stop coming, this site won't either.
 2. New account creation, login, and demo/login
     - Users can sign up, login and logout.
     - Users can login as a demo-user to explore sub-rose.

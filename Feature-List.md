@@ -9,7 +9,7 @@
     - Gives an option to login and create and account.
 4. Dashboard
     - Has a post form that users can use to create a blog.
-    - Has a feed to see other users blogs
+    - Has a feed to see other users posts/blogs
 5. Post form-- MVP feature
     - Gives users the ability to create a blog with text.
     - Gives users the ability to create a blog with an image.
